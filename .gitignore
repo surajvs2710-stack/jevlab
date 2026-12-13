@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.onnx
+*.jsonl
+calibration*.json
+registry.json
+decisions/
+*.log
+jev_fallback
+.DS_Store

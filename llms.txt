@@ -1,0 +1,11 @@
+# jevlab
+> Calibration, split-conformal gating, deterministic solvers, and evaluation tooling for small local System-1 decision models (Verdict + Laya behind a /v1/systemone contract): permutation-averaged temperature-calibrated stacking, singleton-set + probability-floor certification, abstention otherwise.
+
+Author: Suraj Singh. Own code/docs: Apache-2.0. No models, weights, datasets, calibration data, or logs are included; third-party backends keep their own licenses (Verdict license UNVERIFIED upstream — check before commercial use).
+
+## Key files
+- consensus.py: consensus policy layer
+- solvers/: deterministic solvers for exactly-decidable shapes
+- jev_fallback.c: labelled deterministic C fallback
+- make_validation_set3.py / sweep2.py / analyze3.py: generate, sweep, calibrate (split-disciplined)
+- docs/ARCHITECTURE.md, docs/research/: design and research reports
